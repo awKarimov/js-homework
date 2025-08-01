@@ -1,13 +1,13 @@
-while (true) {
-  const num = Math.round(Math.random() * 23) + 44;
-  const check = prompt("Sen shu sonni o`yladingmi?: " + num);
+// while (true) {
+//   const num = Math.round(Math.random() * 23) + 44;
+//   const check = prompt("Sen shu sonni o`yladingmi?: " + num);
 
-  if (check === "yes") {
-    console.log(num);
+//   if (check === "yes") {
+//     console.log(num);
 
-    break;
-  }
-}
+//     break;
+//   }
+// }
 
 // let word = prompt("So‘z kiriting:");
 // let letter = 0;
